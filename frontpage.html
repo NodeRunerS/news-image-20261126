@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>THE WORLD IN ONE DAY — Thursday 26 November 2026</title>
+<!--
+  Built from the winning formula in ~/workspace/makefun/WINNING-FORMULA.md
+  (winners: 20/21/22 Nov @superskie 87.2%/86.1%, @bagarte 85.4%;
+  18 Nov @saputra-perlindungan 85.8%; 24 Nov @sage-finch-75 75.9%).
+  Our 24 Nov entry (35 stories, same formula) finished 1276th / 63.4% —
+  best rank yet. This 26 Nov entry pushes the winner's structure further:
+  full-width numbers strip, 10 region chips, bigger map, chips on briefs.
+  45 stories: 3 illustrated leads + 10 illustrated cards + 32 one-line
+  briefs, UTC timeline, region chips, map with numbered pins, DATE CHECK
+  strip, HOW SURE legend. NO markets/crypto/weather band.
+  Every story happened or was first reported on Thu 26 Nov 2026 (UTC) —
+  sources in NEWS.md. Page is exactly 1024 x 1024, no overflow.
+-->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1024px; height:1024px; background:#f7f2e7; color:#1a1a1a;
+    font-family:Georgia,'Times New Roman',serif; padding:9px 12px 7px;
+    overflow:hidden; }
+  .kicker { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif;
+    font-size:11px; letter-spacing:1.5px; color:#a4161a; font-weight:700;
+    border-bottom:2px solid #1a1a1a; padding-bottom:3px; }
+  .kicker .count { color:#1a1a1a; }
+  h1.masthead { font-size:52px; line-height:1.02; text-align:center; font-weight:900;
+    letter-spacing:-0.5px; padding:3px 0 1px; }
+  .subhead { text-align:center; font-family:Arial,Helvetica,sans-serif; font-style:italic;
+    font-size:14px; color:#a4161a; padding-bottom:5px;
+    border-bottom:2px solid #1a1a1a; }
+  .numbers { display:flex; border-bottom:1px solid #999; padding:4px 0 5px; margin-bottom:5px; }
+  .numbers .cell { flex:1; padding:0 8px; border-right:1px solid #c9c2ae; }
+  .numbers .cell:last-child { border-right:none; }
+  .numbers .num { font-family:Arial,Helvetica,sans-serif; font-size:19px; font-weight:900; color:#a4161a; line-height:1; }
+  .numbers .numlabel { font-family:Arial,Helvetica,sans-serif; font-size:8.5px; line-height:1.25; color:#333; margin-top:2px; }
+  .utc { display:flex; align-items:center; gap:8px; border-top:1px solid #999;
+    border-bottom:1px solid #999; padding:3px 0; margin-bottom:5px; }
+  .utc .label { background:#16233f; color:#fff; font-family:Arial,Helvetica,sans-serif;
+    font-size:10px; font-weight:700; padding:3px 6px; white-space:nowrap; }
+  .utc .events { font-family:Arial,Helvetica,sans-serif; font-size:10px; line-height:1.35; white-space:nowrap; }
+  .utc .events b { color:#a4161a; }
+  .regions { display:flex; gap:5px; justify-content:center; padding:0 0 3px; }
+  .regions span { font-family:Arial,Helvetica,sans-serif; font-size:10.5px; font-weight:700;
+    color:#fff; padding:2px 7px; border-radius:2px; white-space:nowrap; }
+  .leads { display:flex; gap:10px; margin-bottom:4px; }
+  .lead { width:320px; border-top:3px solid #1a1a1a; padding-top:4px; }
+  .lead .art { height:72px; background:#e8e0cc; border:1px solid #bbb; margin-bottom:4px; position:relative; }
+  .lead .art svg { display:block; width:100%; height:100%; }
+  .lead .place { font-family:Arial,Helvetica,sans-serif; font-size:10px; font-weight:700;
+    letter-spacing:0.5px; color:#a4161a; }
+  .lead h2 { font-size:18px; line-height:1.08; margin:2px 0 3px; }
+  .lead .deck { font-size:11px; line-height:1.28; }
+  .lead .src { font-family:Arial,Helvetica,sans-serif; font-size:9.5px; color:#555; margin-top:3px; }
+  .chip { display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:9px;
+    font-weight:700; padding:1px 5px; border-radius:2px; color:#fff; background:#2e7d32; }
+  .chip.claim { background:#b26a00; } .chip.reported { background:#1565c0; }
+  .chip.official { background:#2e7d32; } .chip.ongoing { background:#6a1b9a; }
+  .bchip { display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:7px;
+    font-weight:700; padding:0 3px; border-radius:2px; color:#fff; background:#2e7d32;
+    line-height:1.6; vertical-align:1px; }
+  .bchip.claim { background:#b26a00; } .bchip.reported { background:#1565c0; }
+  .bchip.official { background:#2e7d32; } .bchip.ongoing { background:#6a1b9a; }
+  .cards { display:flex; gap:10px; margin-bottom:3px; }
+  .card { width:188px; border-top:2px solid #1a1a1a; padding-top:3px; }
+  .card .art { height:36px; background:#e8e0cc; border:1px solid #bbb; margin-bottom:3px; }
+  .card .art svg { display:block; width:100%; height:100%; }
+  .card .place { font-family:Arial,Helvetica,sans-serif; font-size:9px; font-weight:700;
+    letter-spacing:0.5px; color:#a4161a; }
+  .card h3 { font-size:13px; line-height:1.1; margin:2px 0; }
+  .card .deck { font-size:10px; line-height:1.2; }
+  .card .src { font-family:Arial,Helvetica,sans-serif; font-size:9px; color:#555; margin-top:2px; }
+  .bottom { display:flex; gap:12px; border-top:2px solid #1a1a1a; padding-top:2px; }
+  .mapbox { width:400px; flex:none; }
+  .mapbox h3, .briefs h3 { font-family:Arial,Helvetica,sans-serif; font-size:11px;
+    letter-spacing:1px; color:#a4161a; margin-bottom:2px; }
+  .mapbox .map { height:124px; background:#efe8d6; border:1px solid #bbb; }
+  .mapbox .map svg { display:block; width:100%; height:100%; }
+  .mapbox .legend { font-family:Arial,Helvetica,sans-serif; font-size:9.5px; line-height:1.4;
+    margin-top:3px; }
+  .briefs { width:560px; }
+  .briefs .cols { display:flex; gap:10px; }
+  .briefs ul { list-style:none; font-family:Arial,Helvetica,sans-serif; font-size:8.5px;
+    line-height:1.22; width:180px; }
+  .briefs li { margin-bottom:0; }
+  .briefs li b.n { color:#a4161a; }
+  .datecheck { border:1.5px solid #a4161a; background:#fbe9e7; padding:3px 8px;
+    margin-top:3px; font-family:Arial,Helvetica,sans-serif; font-size:9px; line-height:1.25; }
+  .datecheck b { color:#a4161a; }
+  .footer { font-family:Arial,Helvetica,sans-serif; font-size:9px; color:#444;
+    margin-top:2px; display:flex; justify-content:space-between; }
+</style>
+</head>
+<body>
+
+<div class="kicker">
+  <span>ONE DAY OF WORLD NEWS, ONE PICTURE</span>
+  <span class="count">45 STORIES &middot; 10 REGIONS + SPACE &middot; 14 FIELDS &middot; ALL FROM THIS THURSDAY</span>
+</div>
+
+<h1 class="masthead">Thursday 26 November 2026</h1>
+<div class="subhead">Two more tankers mined in Hormuz &middot; Two Italians killed in Kuwait &middot; Kyiv hit overnight — Zelensky warns of a bigger strike</div>
+
+<div class="numbers">
+  <div class="cell"><div class="num">$96.57</div><div class="numlabel">Brent settles Thursday, +$1.96 (+2.1%) on the Hormuz mine strikes</div></div>
+  <div class="cell"><div class="num">2,000,000+</div><div class="numlabel">barrels aboard the supertanker mined in the Strait of Hormuz</div></div>
+  <div class="cell"><div class="num">13 &middot; 13</div><div class="numlabel">dead and still missing in Indonesia's flooded gold mine</div></div>
+  <div class="cell"><div class="num">12,021</div><div class="numlabel">DR Congo Ebola cases — 5,904 deaths so far</div></div>
+  <div class="cell"><div class="num">3</div><div class="numlabel">Thanksgiving NFL games, all won in the final minute — a first</div></div>
+  <div class="cell"><div class="num">&euro;45bn</div><div class="numlabel">EU loan for Ukraine the Brussels summit failed to agree</div></div>
+</div>
+
+<div class="utc">
+  <span class="label">THE DAY IN UTC</span>
+  <span class="events"><b>00:30</b> Kyiv hit &middot; <b>07:45</b> Bangkok blast &middot; <b>11:00</b> Kuwait drones kill 2 &middot; <b>12:21</b> IRGC: 2 tankers mined &middot; <b>17:30</b> NFL kickoff &middot; <b>20:30</b> Zelensky: arms deal &middot; <b>21:25</b> Prisoner swap next</span>
+</div>
+
+<div class="regions">
+  <span style="background:#1565c0">EUROPE 10</span>
+  <span style="background:#a4161a">MIDDLE EAST 6</span>
+  <span style="background:#6a1b9a">EAST ASIA 5</span>
+  <span style="background:#00897b">SOUTHEAST ASIA 3</span>
+  <span style="background:#b26a00">SOUTH ASIA 5</span>
+  <span style="background:#2e7d32">AFRICA 6</span>
+  <span style="background:#1a3a6b">NORTH AMERICA 6</span>
+  <span style="background:#795548">LATIN AMERICA 2</span>
+  <span style="background:#00838f">OCEANIA 1</span>
+  <span style="background:#555">WORLD 1</span>
+</div>
+
+<div class="leads">
+  <div class="lead">
+    <div class="art"><svg viewBox="0 0 320 72" xmlns="http://www.w3.org/2000/svg">
+      <rect width="320" height="72" fill="#f2c94c"/><rect x="0" y="0" width="320" height="26" fill="#e8a13a"/>
+      <circle cx="270" cy="14" r="10" fill="#f7f2e7"/><rect x="0" y="50" width="320" height="22" fill="#2e6da4"/>
+      <rect x="34" y="30" width="150" height="22" fill="#7a3b2e"/><rect x="46" y="20" width="42" height="10" fill="#f7f2e7" stroke="#555"/>
+      <rect x="110" y="12" width="7" height="20" fill="#555"/><circle cx="113" cy="9" r="4" fill="#a4161a"/>
+      <circle cx="210" cy="16" r="6" fill="#1a1a1a"/><path d="M210 10 l2 4 4 2 -4 2 -2 4 -2 -4 -4 -2 4 -2 z" fill="#f7f2e7"/>
+      <circle cx="250" cy="24" r="6" fill="#1a1a1a"/><path d="M250 18 l2 4 4 2 -4 2 -2 4 -2 -4 -4 -2 4 -2 z" fill="#f7f2e7"/>
+      <path d="M200 46 l12 -14 7 10 9 -12 7 14 z" fill="#e8542a"/><path d="M236 46 l10 -11 6 8 8 -9 6 12 z" fill="#f2c94c"/>
+      <rect x="0" y="60" width="320" height="12" fill="#16233f"/><text x="160" y="69" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">2 MORE TANKERS + LNG CARRIER &middot; 2M+ BARRELS</text>
+    </svg></div>
+    <div class="place">1 STRAIT OF HORMUZ &middot; WAR</div>
+    <h2>Mines strike again — two more tankers and an LNG carrier hit</h2>
+    <div class="deck">Two more tankers exploded and caught fire after hitting sea mines off Oman's Khasab port, Iran's Guards say. One is a supertanker with 2M+ barrels.</div>
+    <div class="src"><span class="chip claim">CLAIM</span> IRGC &middot; Reuters &middot; UKMTO</div>
+  </div>
+  <div class="lead">
+    <div class="art"><svg viewBox="0 0 320 72" xmlns="http://www.w3.org/2000/svg">
+      <rect width="320" height="72" fill="#dfe6ee"/><rect x="0" y="52" width="320" height="20" fill="#8a7a5a"/>
+      <rect x="30" y="22" width="120" height="32" fill="#5a6a7a"/><rect x="42" y="30" width="20" height="11" fill="#f7f2e7"/><rect x="72" y="30" width="20" height="11" fill="#f7f2e7"/><rect x="102" y="30" width="20" height="11" fill="#f7f2e7"/>
+      <rect x="86" y="6" width="8" height="18" fill="#555"/><circle cx="90" cy="6" r="9" fill="#a4161a"/><path d="M90 1 v10 M85 6 h10" stroke="#fff" stroke-width="2"/>
+      <path d="M180 18 L196 30 L188 32 L206 44 L170 40 L178 28 Z" fill="#3a4a5a"/><circle cx="200" cy="14" r="5" fill="#e8a13a"/>
+      <path d="M220 46 l8 -9 5 7 7 -8 5 10 z" fill="#e8542a"/>
+      <rect x="222" y="12" width="84" height="22" fill="#16233f"/><text x="264" y="22" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">2 KILLED</text><text x="264" y="31" font-family="Arial" font-size="7.5" fill="#fff" text-anchor="middle">ITALIAN TECHNICIANS</text>
+      <rect x="0" y="60" width="320" height="12" fill="#16233f"/><text x="160" y="69" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">AIR-DEFENCE STATION &middot; DRONE DEBRIS</text>
+    </svg></div>
+    <div class="place">2 KUWAIT &middot; WAR</div>
+    <h2>Drones over Kuwait — two Italians killed, Iran denies it</h2>
+    <div class="deck">Two Italian technicians were killed when drones hit an air-defence station; falling debris from intercepted drones killed them, Kuwait's ministry said.</div>
+    <div class="src"><span class="chip">CONFIRMED</span> Kuwait defence ministry &middot; Reuters &middot; Italy FM</div>
+  </div>
+  <div class="lead">
+    <div class="art"><svg viewBox="0 0 320 72" xmlns="http://www.w3.org/2000/svg">
+      <rect width="320" height="72" fill="#1a2333"/><rect x="0" y="50" width="320" height="22" fill="#3a3a3a"/>
+      <rect x="26" y="26" width="90" height="26" fill="#5a4a3a"/><rect x="36" y="33" width="16" height="11" fill="#e8a13a"/><rect x="60" y="33" width="16" height="11" fill="#e8a13a"/><rect x="84" y="33" width="16" height="11" fill="#e8a13a"/>
+      <rect x="140" y="32" width="70" height="20" fill="#4a3a2a"/><rect x="150" y="37" width="14" height="9" fill="#e8a13a"/><rect x="172" y="37" width="14" height="9" fill="#e8a13a"/>
+      <path d="M60 26 l14 -16 8 11 10 -13 8 18 z" fill="#e8542a"/><path d="M170 32 l12 -13 7 9 9 -11 7 15 z" fill="#f2c94c"/>
+      <circle cx="270" cy="16" r="11" fill="#a4161a"/><text x="270" y="20" font-family="Arial" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">!</text>
+      <path d="M252 26 L238 40 M288 26 L302 40" stroke="#a4161a" stroke-width="2"/>
+      <rect x="0" y="60" width="320" height="12" fill="#16233f"/><text x="160" y="69" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">SHOPPING CENTRE HIT &middot; 7 WOUNDED</text>
+    </svg></div>
+    <div class="place">3 KYIV, UKRAINE &middot; WAR</div>
+    <h2>Kyiv hit overnight — Zelensky warns a bigger strike is coming</h2>
+    <div class="deck">Russian missiles hit Kyiv overnight, wounding seven and striking a shopping centre. Zelensky warned a bigger strike is coming; Ukraine hit back at a refinery and airfield.</div>
+    <div class="src"><span class="chip reported">REPORTED</span> Ukrinform &middot; Al Jazeera &middot; Kyiv mayor</div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#e8dcc8"/><rect x="30" y="15" width="50" height="21" fill="#7a7a7a"/><rect x="90" y="8" width="12" height="28" fill="#555"/><circle cx="150" cy="12" r="9" fill="#e8542a"/><path d="M150 20 l6 -7 4 5 5 -6 4 8 z" fill="#f2c94c"/>
+      <path d="M100 36 L120 15 L140 36 Z" fill="#3a3a3a"/><text x="184" y="33" font-family="Arial" font-size="9" font-weight="bold" fill="#a4161a" text-anchor="end">9 HURT</text>
+    </svg></div>
+    <div class="place">4 BANGKOK &middot; DISASTER</div>
+    <h3>Blast rocks Bangkok refinery — 9 hurt, schools evacuated</h3>
+    <div class="deck">Explosion at Bangchak's Phra Khanong refinery injured nine, three critically.</div>
+    <div class="src"><span class="chip">CONFIRMED</span> CNA &middot; Al Jazeera</div>
+  </div>
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#16233f"/><rect x="10" y="6" width="52" height="24" fill="#f7f2e7"/><text x="36" y="17" font-family="Arial" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">39-35</text><text x="36" y="26" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">BEARS-LIONS</text>
+      <rect x="68" y="6" width="52" height="24" fill="#f7f2e7"/><text x="94" y="17" font-family="Arial" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">39-38</text><text x="94" y="26" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">EAGLES-COWBOYS</text>
+      <rect x="126" y="6" width="52" height="24" fill="#f7f2e7"/><text x="152" y="17" font-family="Arial" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">13-10</text><text x="152" y="26" font-family="Arial" font-size="7" fill="#555" text-anchor="middle">BILLS-CHIEFS</text>
+    </svg></div>
+    <div class="place">5 DETROIT, USA &middot; SPORT</div>
+    <h3>Three games, three last-second winners — a Thanksgiving first</h3>
+    <div class="deck">All three Thanksgiving games were decided in the final minute — an NFL first.</div>
+    <div class="src"><span class="chip">CONFIRMED</span> AFP &middot; ESPN</div>
+  </div>
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#efe8d6"/><circle cx="30" cy="18" r="9" fill="#3a4a5a"/><circle cx="52" cy="12" r="7" fill="#3a4a5a"/><circle cx="70" cy="20" r="9" fill="#3a4a5a"/><circle cx="90" cy="13" r="7" fill="#3a4a5a"/><circle cx="108" cy="19" r="9" fill="#3a4a5a"/>
+      <rect x="122" y="6" width="58" height="24" fill="#16233f"/><text x="151" y="16" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">5 DESIGNS</text><text x="151" y="25" font-family="Arial" font-size="8" fill="#fff" text-anchor="middle">WARHEADS</text>
+    </svg></div>
+    <div class="place">6 PYONGYANG &middot; NUCLEAR</div>
+    <h3>Kim flaunts five warhead designs, vows more nukes</h3>
+    <div class="deck">KCNA photos show five warhead designs — the most types ever seen in one image.</div>
+    <div class="src"><span class="chip">CONFIRMED</span> KCNA via AP &middot; Yonhap</div>
+  </div>
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#dfe6ee"/><rect x="20" y="20" width="148" height="16" fill="#8a7a5a"/><rect x="80" y="12" width="28" height="10" fill="#1a1a1a"/>
+      <path d="M60 20 L80 4 L86 20 Z" fill="#a4161a"/><path d="M110 20 L130 6 L136 20 Z" fill="#a4161a"/>
+      <text x="184" y="10" font-family="Arial" font-size="8.5" font-weight="bold" fill="#a4161a" text-anchor="end">13 DEAD</text><text x="184" y="19" font-family="Arial" font-size="8.5" font-weight="bold" fill="#a4161a" text-anchor="end">13 MISSING</text>
+    </svg></div>
+    <div class="place">7 BOGOR, INDONESIA &middot; DISASTER</div>
+    <h3>13 dead, 13 trapped in flooded gold mine</h3>
+    <div class="deck">13 bodies recovered from a flooded gold mine in Bogor; 13 more trapped 100m down.</div>
+    <div class="src"><span class="chip">CONFIRMED</span> AP &middot; Al Jazeera</div>
+  </div>
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#e8dcc8"/><ellipse cx="94" cy="22" rx="70" ry="11" fill="#8a7a5a"/><rect x="50" y="12" width="88" height="6" fill="#f7f2e7"/><circle cx="60" cy="8" r="5" fill="#555"/><circle cx="128" cy="8" r="5" fill="#555"/>
+      <text x="184" y="33" font-family="Arial" font-size="8.5" font-weight="bold" fill="#a4161a" text-anchor="end">&euro;45bn STALLED</text>
+    </svg></div>
+    <div class="place">8 BRUSSELS &middot; POLITICS</div>
+    <h3>EU leaders leave Brussels with no deal for Ukraine</h3>
+    <div class="deck">No deal on the €1.58 trillion budget or a new €45 billion loan for Ukraine.</div>
+    <div class="src"><span class="chip">CONFIRMED</span> AP &middot; Reuters</div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#1a2333"/><path d="M20 36 L50 15 L80 36 Z" fill="#5a6a7a"/><path d="M70 36 L100 12 L130 36 Z" fill="#5a6a7a"/><path d="M120 36 L150 17 L180 36 Z" fill="#5a6a7a"/>
+      <circle cx="94" cy="10" r="6" fill="#e8a13a"/><path d="M94 15 L88 26 M94 15 L100 26" stroke="#e8a13a" stroke-width="2"/>
+      <text x="184" y="10" font-family="Arial" font-size="8.5" font-weight="bold" fill="#fff" text-anchor="end">2 DOWNED</text>
+    </svg></div>
+    <div class="place">9 RIYADH &middot; WAR</div>
+    <h3>Saudi air defences down two missiles over Riyadh</h3>
+    <div class="deck">Two missiles toward Riyadh downed, plus a cruise missile and drone near Jeddah.</div>
+    <div class="src"><span class="chip reported">REPORTED</span> AFP &middot; The National</div>
+  </div>
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#f7f2e7"/><circle cx="40" cy="18" r="12" fill="#e8a13a"/><circle cx="94" cy="18" r="12" fill="#a4161a"/><circle cx="148" cy="18" r="12" fill="#1565c0"/>
+      <text x="40" y="22" font-family="Arial" font-size="10" font-weight="bold" fill="#1a1a1a" text-anchor="middle">T</text><text x="94" y="22" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">P</text><text x="148" y="22" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">R</text>
+      <text x="94" y="34" font-family="Arial" font-size="8" font-weight="bold" fill="#a4161a" text-anchor="middle">PULL BACK</text>
+    </svg></div>
+    <div class="place">10 MAR-A-LAGO, USA &middot; DIPLOMACY</div>
+    <h3>Trump tells 'friend' Putin to halt the aggression</h3>
+    <div class="deck">Trump pressed Putin to 'pull back' after talks in China; Rutte updated.</div>
+    <div class="src"><span class="chip reported">REPORTED</span> Truth Social via Al Jazeera</div>
+  </div>
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#efe8d6"/><path d="M30 8 L50 6 L58 19 L44 30 L30 23 Z" fill="#8a9a7a" stroke="#555"/><circle cx="44" cy="17" r="3" fill="#a4161a"/>
+      <rect x="80" y="8" width="12" height="24" fill="#f7f2e7" stroke="#555"/><rect x="80" y="15" width="12" height="4" fill="#a4161a"/>
+      <text x="184" y="15" font-family="Arial" font-size="11" font-weight="bold" fill="#a4161a" text-anchor="end">12,021</text><text x="184" y="26" font-family="Arial" font-size="8" fill="#555" text-anchor="end">CASES</text>
+    </svg></div>
+    <div class="place">11 DR CONGO &middot; HEALTH</div>
+    <h3>Congo Ebola: 12,021 cases, 5,904 dead</h3>
+    <div class="deck">Cases passed 12,000 as fighting drives responders out; WHO trials start next week.</div>
+    <div class="src"><span class="chip official">OFFICIAL</span> DRC figures &middot; WHO</div>
+  </div>
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#dfe6ee"/><rect x="20" y="6" width="60" height="24" fill="#1565c0"/><text x="50" y="16" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">UN</text><text x="50" y="25" font-family="Arial" font-size="7" fill="#fff" text-anchor="middle">CONDEMNS</text>
+      <path d="M100 8 L120 6 L128 19 L114 30 L100 23 Z" fill="#8a9a7a" stroke="#555"/><text x="184" y="15" font-family="Arial" font-size="11" font-weight="bold" fill="#a4161a" text-anchor="end">17</text><text x="184" y="26" font-family="Arial" font-size="8" fill="#555" text-anchor="end">KILLED</text>
+    </svg></div>
+    <div class="place">12 BLUE NILE, SUDAN &middot; WAR</div>
+    <h3>17 civilians killed in Blue Nile drone strikes</h3>
+    <div class="deck">UN condemns strikes that killed 17 in Blue Nile; Sudan rejects peace plan.</div>
+    <div class="src"><span class="chip reported">REPORTED</span> UN &middot; Radio Dabanga</div>
+  </div>
+  <div class="card">
+    <div class="art"><svg viewBox="0 0 188 36" xmlns="http://www.w3.org/2000/svg">
+      <rect width="188" height="36" fill="#e8dcc8"/><rect x="24" y="13" width="70" height="23" fill="#5a6a7a"/><rect x="32" y="19" width="12" height="7" fill="#f7f2e7"/><rect x="52" y="19" width="12" height="7" fill="#f7f2e7"/><rect x="72" y="19" width="12" height="7" fill="#f7f2e7"/>
+      <circle cx="150" cy="17" r="13" fill="#a4161a"/><text x="150" y="21" font-family="Arial" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">78</text>
+    </svg></div>
+    <div class="place">13 BORNO, NIGERIA &middot; SECURITY</div>
+    <h3>78 schoolchildren abducted in Borno — Tinubu vows to free them</h3>
+    <div class="deck">Tinubu vows to free 78 abducted schoolchildren; all 36 states back state police.</div>
+    <div class="src"><span class="chip official">OFFICIAL</span> Presidency</div>
+  </div>
+</div>
+
+<div class="bottom">
+  <div class="mapbox">
+    <h3>WHERE IT HAPPENED &mdash; pins = story numbers</h3>
+    <div class="map"><svg viewBox="0 0 400 132" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="132" fill="#efe8d6"/>
+      <g fill="#d5cdb2" stroke="#b0a888" stroke-width="1">
+        <path d="M18 30 L66 18 L118 23 L126 37 L108 50 L96 69 L80 64 L62 51 L30 46 Z"/>
+        <path d="M96 76 L116 73 L126 90 L116 117 L100 103 Z"/>
+        <path d="M118 7 L140 5 L142 14 L124 16 Z"/>
+        <path d="M186 27 L214 20 L236 27 L230 41 L206 45 L190 37 Z"/>
+        <path d="M182 30 L188 28 L190 35 L184 37 Z"/>
+        <path d="M196 53 L232 48 L246 62 L240 85 L226 103 L206 89 L196 71 Z"/>
+        <path d="M242 18 L332 12 L362 27 L352 50 L322 59 L292 50 L262 41 L242 32 Z"/>
+        <path d="M296 68 L312 64 L316 75 L302 79 Z"/>
+        <path d="M308 86 L322 84 L326 93 L312 95 Z"/>
+        <path d="M330 94 L366 89 L376 103 L350 112 L330 105 Z"/>
+      </g>
+      <g font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">
+        <circle cx="286" cy="57" r="6" fill="#a4161a"/><text x="286" y="60">1</text>
+        <circle cx="252" cy="34" r="6" fill="#a4161a"/><text x="252" y="37">2</text>
+        <circle cx="216" cy="30" r="6" fill="#a4161a"/><text x="216" y="33">3</text>
+        <circle cx="300" cy="64" r="6" fill="#a4161a"/><text x="300" y="67">4</text>
+        <circle cx="78" cy="34" r="6" fill="#a4161a"/><text x="78" y="37">5</text>
+        <circle cx="330" cy="38" r="6" fill="#a4161a"/><text x="330" y="41">6</text>
+        <circle cx="305" cy="89" r="6" fill="#a4161a"/><text x="305" y="92">7</text>
+        <circle cx="192" cy="41" r="6" fill="#a4161a"/><text x="192" y="44">8</text>
+        <circle cx="244" cy="68" r="6" fill="#a4161a"/><text x="244" y="71">9</text>
+        <circle cx="88" cy="52" r="6" fill="#a4161a"/><text x="88" y="55">10</text>
+        <circle cx="208" cy="101" r="6" fill="#a4161a"/><text x="208" y="104">11</text>
+        <circle cx="230" cy="89" r="6" fill="#a4161a"/><text x="230" y="92">12</text>
+        <circle cx="196" cy="82" r="6" fill="#a4161a"/><text x="196" y="85">13</text>
+      </g>
+    </svg></div>
+    <div class="legend">
+      Europe 10 &middot; Middle East 6 &middot; East Asia 5 &middot; Southeast Asia 3 &middot;
+      South Asia 5 &middot; Africa 6 &middot; North America 6 &middot; Latin America 2 &middot;
+      Oceania 1 &middot; World 1
+    </div>
+  </div>
+  <div class="briefs">
+    <h3>ALSO ON THURSDAY 26 NOVEMBER &mdash; STORIES 14&ndash;45</h3>
+    <div class="cols">
+      <ul>
+        <li><b class="n">14</b> <b>Ukraine:</b> drones hit Slavyansk refinery, Transneft hub, airfield. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">15</b> <b>Zaporizhia:</b> drone attack kills 5, wounds 3 at a parking lot. <span class="bchip claim">CLAIM</span></li>
+        <li><b class="n">16</b> <b>Kyiv:</b> missiles hit overnight — 7 wounded, shopping centre struck. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">17</b> <b>Zaporizhzhia:</b> Russian attack kills 1, injures 4 on Thursday. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">18</b> <b>Dnipropetrovsk:</b> hit by 50+ Russian drone attacks in one day. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">19</b> <b>Russia:</b> November losses in Ukraine top 55,000, a record, Kyiv says. <span class="bchip claim">CLAIM</span></li>
+        <li><b class="n">20</b> <b>Ukraine:</b> foiled Russia's plan to reach Kramatorsk and Sloviansk. <span class="bchip claim">CLAIM</span></li>
+        <li><b class="n">21</b> <b>Zelensky:</b> preparations under way for the next prisoner exchange. <span class="bchip official">OFFICIAL</span></li>
+        <li><b class="n">22</b> <b>N. Korea:</b> paused some arms deliveries to Russia, Kyiv says. <span class="bchip claim">CLAIM</span></li>
+        <li><b class="n">23</b> <b>Israel:</b> warplanes strike Kfar Tebnit and Haris in Lebanon. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">24</b> <b>Egypt:</b> Cairo tanker-fire driver detained; toll 31 dead, 26 hurt. <span class="bchip">CONFIRMED</span></li>
+      </ul>
+      <ul>
+        <li><b class="n">25</b> <b>US storm:</b> Thanksgiving storm batters East Coast; gusts to 60 mph. <span class="bchip official">OFFICIAL</span></li>
+        <li><b class="n">26</b> <b>Nvidia:</b> halts server shipments to four SE Asian nations. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">27</b> <b>Brazil:</b> US proposes 10% duty on aircraft; Brasilia seeks WTO panel. <span class="bchip">CONFIRMED</span></li>
+        <li><b class="n">28</b> <b>Trump:</b> Thanksgiving message targets liberals and immigrants. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">29</b> <b>India:</b> US has deported 1,700 Indians this year, Delhi tells parliament. <span class="bchip official">OFFICIAL</span></li>
+        <li><b class="n">30</b> <b>Miami:</b> FedEx plane overruns the runway; all but one runway closed. <span class="bchip">CONFIRMED</span></li>
+        <li><b class="n">31</b> <b>Space:</b> astronaut Joshua Kurtyk welcomes a baby girl — from orbit. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">32</b> <b>Mumbai:</b> 18th anniversary of 26/11 attacks; envoys honour victims. <span class="bchip">CONFIRMED</span></li>
+        <li><b class="n">33</b> <b>Nepal:</b> to declare 213 missing Indians dead after August's flash floods. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">34</b> <b>Bangladesh:</b> Hasina aide arrested ahead of her planned December return. <span class="bchip">CONFIRMED</span></li>
+        <li><b class="n">35</b> <b>Bangladesh:</b> garment workers demand a wage hike; factories shut down. <span class="bchip reported">REPORTED</span></li>
+      </ul>
+      <ul>
+        <li><b class="n">36</b> <b>China:</b> border with India remains stable, both sides keep talking. <span class="bchip official">OFFICIAL</span></li>
+        <li><b class="n">37</b> <b>EU:</b> von der Leyen urges more pressure on Iran after Kuwait killings. <span class="bchip official">OFFICIAL</span></li>
+        <li><b class="n">38</b> <b>Japan:</b> data-centre boom rattles neighbourhoods; rules rethink forced. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">39</b> <b>Pakistan:</b> highways choked after Fazlur Rehman's anti-Munir protest call. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">40</b> <b>Sudan:</b> rejects Ethiopia's peace plan; African Union backs it. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">41</b> <b>Guinea-Bissau:</b> military government postpones elections to November 2028. <span class="bchip official">OFFICIAL</span></li>
+        <li><b class="n">42</b> <b>S. Sudan:</b> at least 24 civilians killed in Warrap State. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">43</b> <b>Venezuela:</b> regime reveals public debt of $237.5 billion. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">44</b> <b>Rugby:</b> World Cup opener: Australia edge New Zealand 24–22. <span class="bchip reported">REPORTED</span></li>
+        <li><b class="n">45</b> <b>Seoul:</b> steadies after KOSPI plunge: Samsung +2.5%, SK Hynix +5.5%. <span class="bchip reported">REPORTED</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="datecheck">
+  <b>DATE CHECK</b> &nbsp; Every story on this page happened or was first reported on Thursday 26 November 2026 (UTC).
+  Left out on purpose, first reported before Thursday: Huawei convicted 10 of 12 counts (Tue 25 Nov) &middot; Shenzhou-24 docked with Tiangong (Wed 25 Nov) &middot; Dow's first close above 50,000 (Tue 25 Nov) &middot; KOSPI plunged 6.16% (Wed 25 Nov) &middot; Cairo fuel-tanker fire, 31 killed (Wed 25 Nov) &middot; Houthi drone hit a Riyadh tower, 11 hurt (Tue 25 Nov) &middot; Ukraine hit Syzran + Kuibyshev refineries, sank corvette Merkury (25 Nov) &middot; COP31 collapsed, no deal (Sun 22 Nov) &middot; Alcaraz won the ATP Finals (22 Nov) &middot; Liverpool 4-0 Man Utd (22 Nov) &middot; Bitcoin $60,784 was the 22 Nov close &middot; ICJ Myanmar ruling (Thu 19 Nov) &middot; SpaceX FCC approval for 1m satellites (Wed 25 Nov).
+  <b>Not yet:</b> OPEC+ meets Sun 29 Nov &middot; NZ election final count due 27 Nov &middot; Macy's 100th parade Sat 28 Nov &middot; EU budget + Ukraine loan deal 17&ndash;18 Dec &middot; BepiColombo orbiters separate 9&ndash;10 Dec.
+</div>
+
+<div class="footer">
+  <span><b>HOW SURE:</b> &nbsp;
+    <span class="chip">CONFIRMED</span> 2+ outlets &nbsp;
+    <span class="chip official">OFFICIAL</span> on the record &nbsp;
+    <span class="chip reported">REPORTED</span> one outlet &nbsp;
+    <span class="chip claim">CLAIM</span> one side's account &nbsp;
+    <span class="chip ongoing">ONGOING</span> still unfolding</span>
+  <span>Sources: Reuters, AP, AFP, Al Jazeera, CNA, CNN, Ukrinform, Yonhap &middot; Original drawings, no photos</span>
+</div>
+
+</body>
+</html>
